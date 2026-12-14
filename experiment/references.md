@@ -16,6 +16,7 @@ Contributors :
 <ul style="list-style-type: none;">
 <li>Prajna K | NITK</li>
 <li>Sibeesh Padiyoor | NITK</li>
+<li>Vismaya M Kumar | NITK</li>
 <li>Akshaya | NITK</li>
 <li>Anusha B Salian| NITK</li>
   </ul></td>
